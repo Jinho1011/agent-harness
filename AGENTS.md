@@ -108,6 +108,9 @@ works, style.
   navigation, login, form interaction, and page extraction; a plain HTTP fetch is enough for
   public pages. When `BU_CDP_URL` is set, attach to that browser instead of starting another.
   Existing project requirements and explicitly requested browser tools take precedence.
+- Before using the connected Galaxy S25 (`adb`, `scrcpy`, `mobile-mcp`), run `s25-unlock` first
+  if the phone may be locked or absent from USB (`adb devices`); it is idempotent and falls back
+  to cached Wi-Fi TLS ADB when locked. See the `galaxy-s25` skill.
 - Home, credential, PATH, and temporary paths come from the environment (`$HOME`, probing), never
   from a hardcoded machine.
 - When a task hits a CPU-bound hotspot worth porting to Rust, needs an agent-native CLI wrapper for

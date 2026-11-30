@@ -132,6 +132,15 @@
       ]
     },
     {
+      "name": "galaxy-s25",
+      "source": "local",
+      "profiles": [
+        "core"
+      ],
+      "treeSha256": "0935262597e477318766d51270e2ae7015dd25c2a5a7e8b88c3c88def44fd782",
+      "installPath": "~/.agents/skills/galaxy-s25"
+    },
+    {
       "name": "game-ai",
       "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "sourceRevision": "c6ca6c41c839b68319ffc08430b99ab768debc32",

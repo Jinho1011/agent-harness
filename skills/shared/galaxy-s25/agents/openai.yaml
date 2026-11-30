@@ -1,0 +1,3 @@
+interface:
+  display_name: "Galaxy S25"
+  short_description: "Wake and unlock the connected Galaxy S25 before ADB or UI tasks"
