@@ -8,7 +8,7 @@ Install shared instructions, skill profiles, shell guards, a verifier and MCP se
 | Area | Targets and configuration |
 | --- | --- |
 | Instructions | Claude Code, Codex, Antigravity and Gemini CLI. Set Cursor User Rules manually. |
-| Shared skills (60) | Codex and Cursor read `~/.agents/skills`. Claude Code and Antigravity use symlinks. |
+| Shared skills (61) | Codex and Cursor read `~/.agents/skills`. Claude Code and Antigravity use symlinks. |
 | Shell guard | claude off, codex deny, cursor deny, antigravity ask |
 | Verifier | Claude Code, Codex and Antigravity. Copy into Cursor projects manually. |
 | MCP servers | blender (User), context7 (User), mobile-mcp (Project (optional)), rea (Project (optional)) |
@@ -206,6 +206,7 @@ machines where Cursor is installed.
 | diagnosing-bugs | [mattpocock/skills](https://github.com/mattpocock/skills) | core | auto |
 | domain-modeling | [mattpocock/skills](https://github.com/mattpocock/skills) | core | auto |
 | eli5 | [dreambigou/eli5](https://github.com/dreambigou/eli5) | core | auto |
+| galaxy-s25 | local | core | auto |
 | game-ai | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | gamedev | manual |
 | game-feel | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | gamedev | manual |
 | game-router | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | gamedev | auto |
