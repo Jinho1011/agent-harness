@@ -181,6 +181,16 @@
       ]
     },
     {
+      "name": "gemini-frontend-design",
+      "source": "https://github.com/google-gemini/demolab",
+      "sourceRevision": "6a5e364114af46a31afd64f833a41e3d83271da6",
+      "treeSha256": "65936f3b8b73948281bae8174854207a9445ca3e2c7d74b824d93496181af66a",
+      "installPath": "~/.agents/skills/gemini-frontend-design",
+      "profiles": [
+        "core"
+      ]
+    },
+    {
       "name": "godot-3d-essentials",
       "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "sourceRevision": "c6ca6c41c839b68319ffc08430b99ab768debc32",
