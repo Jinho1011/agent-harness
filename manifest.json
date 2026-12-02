@@ -21,16 +21,6 @@
       ]
     },
     {
-      "name": "asd-ste100",
-      "source": "https://github.com/danyuchn/asd-ste100-skill",
-      "sourceRevision": "65c8ab6ef5fcb3619c8e6daca43e68627f3d7b4a",
-      "treeSha256": "45aed2acc3b65b570d372765e89ac5f91cd425bf46cc090e4960192a39d2a9c7",
-      "installPath": "~/.agents/skills/asd-ste100",
-      "profiles": [
-        "core"
-      ]
-    },
-    {
       "name": "ask-matt",
       "source": "https://github.com/mattpocock/skills",
       "sourceRevision": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
