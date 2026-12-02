@@ -8,7 +8,7 @@ Install shared instructions, skill profiles, shell guards, a verifier and MCP se
 | Area | Targets and configuration |
 | --- | --- |
 | Instructions | Claude Code, Codex, Antigravity and Gemini CLI. Set Cursor User Rules manually. |
-| Shared skills (62) | Codex and Cursor read `~/.agents/skills`. Claude Code and Antigravity use symlinks. |
+| Shared skills (63) | Codex and Cursor read `~/.agents/skills`. Claude Code and Antigravity use symlinks. |
 | Shell guard | claude off, codex deny, cursor deny, antigravity ask |
 | Verifier | Claude Code, Codex and Antigravity. Copy into Cursor projects manually. |
 | MCP servers | blender (User), context7 (User), mobile-mcp (Project (optional)), rea (Project (optional)) |
@@ -203,6 +203,7 @@ machines where Cursor is installed.
 | codebase-design | [mattpocock/skills](https://github.com/mattpocock/skills) | core | auto |
 | colab-operator | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | core | auto |
 | create-game-assets | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | gamedev | manual |
+| deep-research | [google-gemini/demolab](https://github.com/google-gemini/demolab) | core | auto |
 | diagnosing-bugs | [mattpocock/skills](https://github.com/mattpocock/skills) | core | auto |
 | domain-modeling | [mattpocock/skills](https://github.com/mattpocock/skills) | core | auto |
 | eli5 | [dreambigou/eli5](https://github.com/dreambigou/eli5) | core | auto |

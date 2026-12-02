@@ -102,6 +102,16 @@
       ]
     },
     {
+      "name": "deep-research",
+      "source": "https://github.com/google-gemini/demolab",
+      "sourceRevision": "6a5e364114af46a31afd64f833a41e3d83271da6",
+      "treeSha256": "5ccae5f7adc3f0119adb5dd33f2853863cc20a84a2d444e691d9d1164d5e8c4d",
+      "installPath": "~/.agents/skills/deep-research",
+      "profiles": [
+        "core"
+      ]
+    },
+    {
       "name": "diagnosing-bugs",
       "source": "https://github.com/mattpocock/skills",
       "sourceRevision": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
